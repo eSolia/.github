@@ -1,6 +1,6 @@
 [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/fbd788)
 
-**Last Updated:** November 29th, 2026 at 1:31:36 AM GMT+9 &nbsp; **Today is:** Monday, November 30, 2026
+**Last Updated:** November 30th, 2026 at 1:31:40 AM GMT+9 &nbsp; **Today is:** Tuesday, December 1, 2026
 
 ## Welcome 👋
 
@@ -146,15 +146,15 @@ Scan results feed a signed evidence bundle — SBOM, policy decision, and manife
 
 ### English
 
+- [Copilot app affects your PC performance](https://esolia.co.jp/blog/en/posts/20260522-copilot-pc-performance-en/) — _If your PC has been feeling slow lately, Copilot might be the unexpected cause. Learn how Copilot ca..._
 - [Why restarting your PC fixes many problems: A simple explanation](https://esolia.co.jp/blog/en/posts/20260528-restarting-your-pc-en/) — _Why do IT support teams often say “Please restart your computer”? This article explains how restarti..._
 - [Critical PHP flaws: five questions to ask your web team today](https://esolia.co.jp/blog/en/posts/20261022-php-critical-vulnerability-en/) — _Two critical PHP vulnerabilities let attackers run their own code on unpatched web servers, and Japa..._
-- [Beyond File Explorer: Better File Managers for Windows](https://esolia.co.jp/blog/en/posts/20261020-explorer-alternatives-windows-en/) — _File Explorer does the basics, but if you move files around all day, a dual-pane file manager saves ..._
 
 ### 日本語
 
+- [最近PCが重いと思ったら「Copilot」を終了させよう](https://esolia.co.jp/blog/posts/20260522-pcが重い-copilot-ja/)
 - [パソコン再起動でなぜ直る？IT担当者がまず「再起動してください」と言う理由](https://esolia.co.jp/blog/posts/20260528-再起動してください-ja/)
 - [PHPの重大な脆弱性：今日、Web担当者に確認したい5つのこと](https://esolia.co.jp/blog/posts/20261022-php重大脆弱性-確認事項-ja/)
-- [エクスプローラーの一歩先へ：Windowsで使えるファイル管理ツール](https://esolia.co.jp/blog/posts/20261020-エクスプローラー代替ツール-ja/)
 
 ## Build Stats
 
