@@ -1,6 +1,6 @@
 [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/fbd788)
 
-**Last Updated:** December 5th, 2026 at 1:31:47 AM GMT+9 &nbsp; **Today is:** Sunday, December 6, 2026
+**Last Updated:** December 6th, 2026 at 1:32:00 AM GMT+9 &nbsp; **Today is:** Monday, December 7, 2026
 
 ## Welcome 👋
 
@@ -146,14 +146,14 @@ Scan results feed a signed evidence bundle — SBOM, policy decision, and manife
 
 ### English
 
-- [Copilot app affects your PC performance](https://esolia.co.jp/blog/en/posts/20260522-copilot-pc-performance-en/) — _If your PC has been feeling slow lately, Copilot might be the unexpected cause. Learn how Copilot ca..._
-- [Why restarting your PC fixes many problems: A simple explanation](https://esolia.co.jp/blog/en/posts/20260528-restarting-your-pc-en/) — _Why do IT support teams often say “Please restart your computer”? This article explains how restarti..._
-- [Critical PHP flaws: five questions to ask your web team today](https://esolia.co.jp/blog/en/posts/20261022-php-critical-vulnerability-en/) — _Two critical PHP vulnerabilities let attackers run their own code on unpatched web servers, and Japa..._
+- [PC running slow? Check whether Copilot starts with Windows](https://esolia.co.jp/blog/en/posts/20260522-copilot-pc-performance-en/) — _A slow PC with no new software: the Copilot app was eating memory and CPU. Stop it launching at star..._
+- [Why a restart fixes PC problems a shutdown may not](https://esolia.co.jp/blog/en/posts/20260528-restarting-your-pc-en/) — _Slow PC, frozen Teams, Outlook won't open? A restart clears memory and stuck processes. Why IT asks ..._
+- [Critical PHP flaws: five questions to ask your web team today](https://esolia.co.jp/blog/en/posts/20261022-php-critical-vulnerability-en/) — _Two critical PHP flaws let attackers run code on unpatched web servers, and Japan's Prime Minister u..._
 
 ### 日本語
 
 - [最近PCが重いと思ったら「Copilot」を終了させよう](https://esolia.co.jp/blog/posts/20260522-pcが重い-copilot-ja/)
-- [パソコン再起動でなぜ直る？IT担当者がまず「再起動してください」と言う理由](https://esolia.co.jp/blog/posts/20260528-再起動してください-ja/)
+- [なぜ再起動でPCの不調が直る？シャットダウンとの違い](https://esolia.co.jp/blog/posts/20260528-再起動してください-ja/)
 - [PHPの重大な脆弱性：今日、Web担当者に確認したい5つのこと](https://esolia.co.jp/blog/posts/20261022-php重大脆弱性-確認事項-ja/)
 
 ## Build Stats
