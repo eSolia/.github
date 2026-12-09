@@ -1,6 +1,6 @@
 [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/fbd788)
 
-**Last Updated:** December 8th, 2026 at 1:31:39 AM GMT+9 &nbsp; **Today is:** Wednesday, December 9, 2026
+**Last Updated:** December 9th, 2026 at 1:32:12 AM GMT+9 &nbsp; **Today is:** Thursday, December 10, 2026
 
 ## Welcome 👋
 
@@ -163,8 +163,8 @@ Scan results feed a signed evidence bundle — SBOM, policy decision, and manife
 | Repo Total Files | 0 |
 | Repo Size in KB | 142 |
 | Lume Version | v3.2.4 |
-| Deno Version | 2.9.8 |
-| V8 Version | 15.0.245.2-rusty |
+| Deno Version | 2.9.9 |
+| V8 Version | 15.8.62.23-rusty |
 | Typescript Version | 6.0.3 |
 | Timezone | Asia/Tokyo |
 
