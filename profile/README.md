@@ -1,6 +1,6 @@
 [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/fbd788)
 
-**Last Updated:** December 23rd, 2026 at 1:32:09 AM GMT+9 &nbsp; **Today is:** Thursday, December 24, 2026
+**Last Updated:** December 24th, 2026 at 1:32:07 AM GMT+9 &nbsp; **Today is:** Friday, December 25, 2026
 
 ## Welcome 👋
 
@@ -146,15 +146,15 @@ Scan results feed a signed evidence bundle — SBOM, policy decision, and manife
 
 ### English
 
+- [What should I do when the file saving popup takes up the entire screen?](https://esolia.co.jp/blog/en/posts/20260325-the-file-saving-popup-en/) — _Here's how to adjust the size of the save destination screen that appears when saving files on a PC...._
 - [PC running slow? Check whether Copilot starts with Windows](https://esolia.co.jp/blog/en/posts/20260522-copilot-pc-performance-en/) — _A slow PC with no new software: the Copilot app was eating memory and CPU. Stop it launching at star..._
 - [Why a restart fixes PC problems a shutdown may not](https://esolia.co.jp/blog/en/posts/20260528-restarting-your-pc-en/) — _Slow PC, frozen Teams, Outlook won't open? A restart clears memory and stuck processes. Why IT asks ..._
-- [Critical PHP flaws: five questions to ask your web team today](https://esolia.co.jp/blog/en/posts/20261022-php-critical-vulnerability-en/) — _Two critical PHP flaws let attackers run code on unpatched web servers, and Japan's Prime Minister u..._
 
 ### 日本語
 
+- [困った！ファイル保存時のポップアップが画面いっぱいに広がったままでどうすればいい？](https://esolia.co.jp/blog/posts/20260323-ポップアップが画面いっぱい-ja/)
 - [最近PCが重いと思ったら「Copilot」を終了させよう](https://esolia.co.jp/blog/posts/20260522-pcが重い-copilot-ja/)
 - [なぜ再起動でPCの不調が直る？シャットダウンとの違い](https://esolia.co.jp/blog/posts/20260528-再起動してください-ja/)
-- [PHPの重大な脆弱性：今日、Web担当者に確認したい5つのこと](https://esolia.co.jp/blog/posts/20261022-php重大脆弱性-確認事項-ja/)
 
 ## Build Stats
 
